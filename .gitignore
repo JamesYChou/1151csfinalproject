@@ -1,0 +1,11 @@
+inventory
+inventory.exe
+checker
+checker.exe
+*.o
+runs/
+verification/edge-runs/
+_before_claude/
+hidden_tests/
+checker.c
+tests/
